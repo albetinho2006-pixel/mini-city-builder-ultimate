@@ -16,7 +16,7 @@ renderer.zoom(2);
 renderer.dispose();
 ```
 
-The module exposes `window.MCBUWebGL.version === 2`. Creation throws a descriptive error when WebGL 2 is unavailable.
+The module exposes `window.MCBUWebGL.version === 2`. Creation throws a descriptive error when WebGL 2 is unavailable. The returned renderer now accepts live city arrays with `renderer.setScene({ buildings, cars, people })`; it maps the current game entity types to basic 3D block geometry. This is an integration interface, not yet a complete visual conversion: residents and vehicles are currently represented by simple blocks, and sports, traffic rules, crime effects, lighting and materials still need dedicated 3D implementations.
 
 ## Next integration work
 1. Add a controlled renderer selection/feature flag and a dedicated WebGL canvas.
