@@ -1,6 +1,6 @@
 # Mini City Builder Ultimate 3D
 
-Primeira base jogável 3D/2.5D, sem bibliotecas externas e sem chamadas de rede.
+Protótipo jogável de construção de cidade em Canvas 2.5D, sem bibliotecas externas e sem chamadas de rede. Não é ainda um motor 3D WebGL.
 
 ## Funcionalidades nesta versão
 - Cidade desenhada em canvas com perspectiva, profundidade e rotação.
