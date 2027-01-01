@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#101a27">
+  <meta name="description" content="Mini City Builder Ultimate 3D - constrói e gere a tua cidade.">
+  <title>Mini City Builder Ultimate 3D</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">MC</span><div><strong>Mini City Builder</strong><small>ULTIMATE 3D</small></div></div>
+      <div class="stats">
+        <span>💰 <b id="money">12000</b></span><span>👥 <b id="population">24</b></span><span>⭐ <b id="level">1</b></span>
+      </div>
+      <button id="themeBtn" class="icon-btn" aria-label="Mudar tema">☼</button>
+    </header>
+    <section class="stage-wrap">
+      <canvas id="world" aria-label="Vista 3D da cidade"></canvas>
+      <div class="hud">
+        <div class="pill"><span class="dot green"></span><span id="status">Cidade operacional</span></div>
+        <div class="pill">😊 <span id="happiness">82</span>%</div>
+      </div>
+      <div class="camera-controls">
+        <button id="rotateLeft" aria-label="Rodar para a esquerda">↶</button>
+        <button id="zoomIn" aria-label="Aproximar">＋</button>
+        <button id="zoomOut" aria-label="Afastar">－</button>
+        <button id="rotateRight" aria-label="Rodar para a direita">↷</button>
+      </div>
+      <div class="hint">Arrasta para rodar a cidade · usa + e − para zoom</div>
+    </section>
+    <nav class="toolbar" aria-label="Construção">
+      <button class="tool active" data-tool="select"><span>↖</span>Selecionar</button>
+      <button class="tool" data-tool="house"><span>⌂</span>Casa</button>
+      <button class="tool" data-tool="road"><span>━</span>Estrada</button>
+      <button class="tool" data-tool="park"><span>♣</span>Parque</button>
+      <button class="tool" data-tool="shop"><span>▣</span>Loja</button>
+      <button class="tool" data-tool="police"><span>★</span>Esquadra</button>
+    </nav>
+    <section class="panels">
+      <article class="panel">
+        <div class="panel-head"><h2>Centro de controlo</h2><span class="live">● AO VIVO</span></div>
+        <div class="metrics">
+          <div><small>Receita por ciclo</small><strong id="income">+180</strong></div>
+          <div><small>Segurança</small><strong id="safety">78%</strong></div>
+          <div><small>Criminalidade</small><strong id="crime">Baixa</strong></div>
+        </div>
+        <div class="event" id="event">Bem-vindo! Constrói a tua cidade e acompanha os habitantes.</div>
+      </article>
+      <article class="panel">
+        <div class="panel-head"><h2>Acções da cidade</h2><span class="muted">Simulação</span></div>
+        <div class="actions">
+          <button id="crimeBtn">🚨 Simular ocorrência</button>
+          <button id="sportsBtn">⚽ Evento desportivo</button>
+          <button id="saveBtn">💾 Guardar agora</button>
+          <button id="resetBtn" class="danger">↻ Reiniciar cidade</button>
+        </div>
+      </article>
+    </section>
+    <footer>Versão inicial 3D · Progresso guardado neste dispositivo · Sem serviços externos</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
