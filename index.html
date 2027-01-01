@@ -20,11 +20,13 @@
     </header>
     <section class="stage-wrap">
       <canvas id="world" aria-label="Vista da cidade em perspectiva 2.5D"></canvas>
+      <canvas id="world3d" aria-label="Vista experimental da cidade em 3D" hidden></canvas>
       <div class="hud">
         <div class="pill"><span class="dot green"></span><span id="status">Cidade operacional</span></div>
         <div class="pill">😊 <span id="happiness">82</span>%</div>
       </div>
       <div class="camera-controls">
+        <button id="viewModeBtn" aria-label="Alternar vista 2.5D e 3D">3D</button>
         <button id="rotateLeft" aria-label="Rodar para a esquerda">↶</button>
         <button id="zoomIn" aria-label="Aproximar">＋</button>
         <button id="zoomOut" aria-label="Afastar">－</button>
@@ -73,6 +75,7 @@
     </section>
     <footer>Simulação 2.5D · Progresso guardado neste dispositivo · Sem serviços externos</footer>
   </main>
+  <script src="renderer-webgl.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
